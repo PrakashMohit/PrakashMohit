@@ -10,7 +10,7 @@ I work on AI systems: language models, agents, vision, and the plumbing that mak
 
 ## Experience
 
-<img src="./assets/experience.svg" alt="Experience: Research Intern, Department of Computer Science, IIT Madras. Industry Interaction and placement systems, IIT Madras: finding opportunities and scraping job posts, data cleaning and AI-based extraction, keeping track of recruiter contacts, placement dashboards and an AI interviewer." width="100%">
+<img src="./assets/experience.svg" alt="Experience: Research Intern, Department of Computer Science, IIT Madras. CODE , IIC Tech and Ops Intern, IIT Madras: Finding opportunities and Scraping job posts, Data Cleaning and AI-based extraction, keeping track of recruiter contacts, placement dashboards and an AI interviewer." width="100%">
 
 Some of the placement work is public: [Placement Intelligence Platform](https://github.com/PrakashMohit/Placement-Intelligence-Platform), [Scrapers for IIC](https://github.com/PrakashMohit/Scrapers-For-IIC), [BlueBook automation](https://github.com/PrakashMohit/IITM_BlueBook_Automation) and [email automation](https://github.com/PrakashMohit/IITM-Email_Automation).
 
